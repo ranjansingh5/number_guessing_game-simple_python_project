@@ -1,4 +1,4 @@
-# 🎯 Number Guessing Game (Python)
+# 🎯 Number Guessing Game 
 
 This is a simple **Number Guessing Game** written in Python.  
 The program randomly selects a number between **1 and 100**, and the user has to guess it.
